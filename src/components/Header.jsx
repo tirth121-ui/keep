@@ -17,7 +17,7 @@ function Header({
     <header className="sticky top-0 z-50 bg-[#202124] border-b border-gray-700 h-16 flex items-center justify-between px-6">
 
       {/* Left */}
-      <div className="flex items-center gap-5">
+      <div className="flex items-center gap-3">
 
         <button
           onClick={() => setSidebarOpen(!sidebarOpen)}
@@ -34,7 +34,7 @@ function Header({
             className="w-10 h-10"
           />
 
-          <h1 className="text-3xl text-gray-200 font-normal">
+          <h1 className="hidden md:block text-2xl text-gray-200">
             Keep
           </h1>
 
